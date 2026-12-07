@@ -1,0 +1,15 @@
+{
+  "name": "tempo-chess",
+  "version": "1.0.0",
+  "description": "Free, self-hosted chess site: live multiplayer, Stockfish in the browser, analysis, puzzles.",
+  "main": "server.js",
+  "license": "GPL-3.0-or-later",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js",
+    "puzzles": "node scripts/make-puzzles.js",
+    "test": "node scripts/selftest.js"
+  },
+  "dependencies": { "ws": "^8.18.0" },
+  "devDependencies": { "stockfish": "^19.0.1" }
+}

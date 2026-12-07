@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: tempo-chess
+    runtime: node
+    plan: free            # free plan: disk is ephemeral and the service sleeps when idle (see README)
+    buildCommand: npm ci --omit=dev
+    startCommand: node server.js
+    envVars:
+      - key: TRUST_PROXY
+        value: "1"
+      - key: DATA_DIR
+        value: /tmp/tempo-data

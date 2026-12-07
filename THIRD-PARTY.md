@@ -1,0 +1,5 @@
+- Stockfish 19 (WASM build by Nathan Rugg, npm `stockfish`) — GPL-3.0 — public/engine/ (licence text: COPYING-stockfish.txt)
+- Pieces from github.com/lichess-org/lila/public/piece: cburnett (Colin M. L. Burnett, GPL-2.0+), merida (Armando Hernandez Marroquin, GPL-2.0+), chessnut (Alexis Luengas, Apache-2.0), spatial (Maurizio Monge, MIT)
+- Schibsted Grotesk (Schibsted Products & Tech) — SIL Open Font License 1.1 — public/fonts/
+- ws (MIT)
+- The Opera Game shown on the home page (Morphy, 1858) is in the public domain.
